@@ -43,6 +43,7 @@ Each guide walks through installation, configuration, and first run — so you c
 
 - [DeepSeek Platform](https://platform.deepseek.com/) — get an API key.
 - [DeepSeek API Docs](https://api-docs.deepseek.com/) — API reference and guides.
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured global datasets with official toolkits for DeepSeek, Qwen Agent, and LobeChat.
 
 ## Contributing
 
